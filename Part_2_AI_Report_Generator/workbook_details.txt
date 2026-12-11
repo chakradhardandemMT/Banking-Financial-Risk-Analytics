@@ -1,0 +1,16 @@
+
+Customer_Details_Cleaned
+Rows: 500
+Columns: ['Customer_ID', 'Customer_Name', 'Age', 'Employment_Type', 'Monthly_Income', 'City', 'Branch_ID', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Changed Cell', 'Formula / Cleaning Method', 'Problem Found']
+
+Loan_Applications_Cleaned
+Rows: 704
+Columns: ['Loan_ID', 'Customer_ID', 'Loan_Type', 'Loan_Amount', 'Interest_Rate', 'Loan_Tenure_Months', 'EMI_Amount', 'Application_Date', 'Loan_Status', 'Branch_ID', 'Loan_Category', 'Customer_Loan_Count', 'Multiple_Loan_Flag', 'Unnamed: 13', 'Unnamed: 14', 'Changed Cell', 'Formula / Cleaning Method', 'Problem Found']
+
+Repayment_History_Cleaned
+Rows: 3000
+Columns: ['Repayment_ID', 'Loan_ID', 'Due_Date', 'Payment_Date', 'Amount_Due', 'Amount_Paid', 'Payment_Status', 'Outstanding_Amount', 'Overdue_Days', 'Repayment_Category', 'Late_Flag', 'Partial_Flag', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Changed Cell', 'Formula / Cleaning Method', 'Problem Found']
+
+Branch_Details_Cleaned
+Rows: 20
+Columns: ['Branch_ID', 'Branch_Name', 'City', 'Region', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Changed Cell', 'Formula / Cleaning Method', 'Problem Found']
